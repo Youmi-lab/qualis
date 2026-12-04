@@ -203,6 +203,9 @@ button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
 .confetti{position:absolute;inset:0;pointer-events:none}.confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;background:var(--h);animation:fall 2.2s ease-in var(--d) both}
 @keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--x),520px) rotate(540deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.award-badge svg,.award-badge .shine,.confetti i{animation:none}.confetti{display:none}}
+body{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22420%22%20viewBox%3D%220%200%20260%20260%22%20fill%3D%22none%22%20stroke%3D%22%232f6fb3%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.2%22%3E%0A%3Cpath%20d%3D%22M30%2020v18l-12%2022a5%205%200%200%200%204%207h26a5%205%200%200%200%204-7L40%2038V20M26%2020h18M22%2052h26%22/%3E%0A%3Ccircle%20cx%3D%22200%22%20cy%3D%2240%22%20r%3D%227%22/%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2258%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22196%22%20cy%3D%2268%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M205%2045l12%209M200%2047l-2%2015%22/%3E%0A%3Cpath%20d%3D%22M120%20120l3%207%208%201-6%205%202%208-7-4-7%204%202-8-6-5%208-1z%22/%3E%0A%3Ccircle%20cx%3D%22200%22%20cy%3D%22190%22%20r%3D%2212%22/%3E%3Cpath%20d%3D%22M209%20199l12%2012%22/%3E%0A%3Cpath%20d%3D%22M140%2030l14%2026M136%2034l8-4M150%2056l-2%206-4-2z%22/%3E%0A%3Cpath%20d%3D%22M110%20220c6-8%2014%208%2020%200s14%208%2020%200%22/%3E%0A%3Cpath%20d%3D%22M60%20160h20v30a10%2010%200%200%201-20%200z%20M56%20160h28%22/%3E%3Cpath%20d%3D%22M18%20125h14M25%20118v14%22/%3E%0A%3C/svg%3E");background-size:420px 420px;background-attachment:fixed}
+[data-theme=dark] body{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22420%22%20viewBox%3D%220%200%20260%20260%22%20fill%3D%22none%22%20stroke%3D%22%235b8fc7%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.12%22%3E%0A%3Cpath%20d%3D%22M30%2020v18l-12%2022a5%205%200%200%200%204%207h26a5%205%200%200%200%204-7L40%2038V20M26%2020h18M22%2052h26%22/%3E%0A%3Ccircle%20cx%3D%22200%22%20cy%3D%2240%22%20r%3D%227%22/%3E%3Ccircle%20cx%3D%22222%22%20cy%3D%2258%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%22196%22%20cy%3D%2268%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M205%2045l12%209M200%2047l-2%2015%22/%3E%0A%3Cpath%20d%3D%22M120%20120l3%207%208%201-6%205%202%208-7-4-7%204%202-8-6-5%208-1z%22/%3E%0A%3Ccircle%20cx%3D%22200%22%20cy%3D%22190%22%20r%3D%2212%22/%3E%3Cpath%20d%3D%22M209%20199l12%2012%22/%3E%0A%3Cpath%20d%3D%22M140%2030l14%2026M136%2034l8-4M150%2056l-2%206-4-2z%22/%3E%0A%3Cpath%20d%3D%22M110%20220c6-8%2014%208%2020%200s14%208%2020%200%22/%3E%0A%3Cpath%20d%3D%22M60%20160h20v30a10%2010%200%200%201-20%200z%20M56%20160h28%22/%3E%3Cpath%20d%3D%22M18%20125h14M25%20118v14%22/%3E%0A%3C/svg%3E")}
+body.focus,[data-theme=dark] body.focus{background-image:none}
 </style>
 </head>
 <body>
@@ -262,7 +265,7 @@ const I=(n,c='')=>`<svg class="ico ${c}" viewBox="0 0 24 24" fill="none" stroke=
 /* Lien du formulaire « Donner mon avis » (Google Forms). Colle ton lien entre les guillemets. */
 const AVIS_URL='https://docs.google.com/forms/d/e/1FAIpQLSdYq5aJl4nIzth-r4bPiYyXUJcsyo8CXSBUo5CG1tWhbDalIQ/viewform';
 
-/* Programme : 4 thèmes × 3 niveaux. « lesson » = identifiant d'une leçon jouable. */
+/* Programme : 5 thèmes × 3 niveaux. « lesson » = identifiant d'une leçon jouable. */
 const LV={D:'Découverte',A:'Approfondi',E:'Expert'};
 const NOTIONS=[
  {id:'bases',t:'Les bases',ic:'blocks',c:'#7b3fa0',d:'Les réflexes de la qualité',ordered:true,levels:{
@@ -273,7 +276,8 @@ const NOTIONS=[
   A:[{t:'Le système qualité et les processus',d:'SMQ et cartographie des processus',lesson:'smq'},
      {t:'Résoudre un problème',d:'5 pourquoi, Ishikawa, QQOQCP, Pareto',lesson:'outils'},
      {t:'La gestion documentaire',d:'Procédures, modes opératoires, enregistrements',lesson:'docs'},
-     {t:'Les CAPA',d:'Actions correctives et préventives',lesson:'capa'}],
+     {t:'Les CAPA',d:'Actions correctives et préventives',lesson:'capa'},
+     {t:'L’amélioration continue',d:'Lean, 5S, Kaizen',lesson:'lean'}],
   E:[{t:'La gestion des risques',d:'Évaluer la criticité, AMDEC',lesson:'risques'},
      {t:'Déviations et changements',d:'Gérer les écarts et les modifications',lesson:'deviations'}]}},
  {id:'mesurer',t:'Mesurer',ic:'chart',c:'#2f6fb3',d:'Indicateurs et objectifs',levels:{
@@ -298,9 +302,15 @@ const NOTIONS=[
      {t:'Les BPF',d:'La fabrication des médicaments',lesson:'bpf'},
      {t:'HACCP et ISO 22000',d:'La sécurité des aliments',lesson:'haccp'},
      {t:'ISO 22716 et règlement cosmétique',d:'Les cosmétiques',lesson:'cosm'},
-     {t:'ISO 14001',d:'Le management environnemental',lesson:'iso14001'}],
+     {t:'ISO 14001',d:'Le management environnemental',lesson:'iso14001'},
+     {t:'La veille réglementaire',d:'Rester à jour des textes',lesson:'veille'}],
   E:[{t:'BPL et BPC',d:'Études précliniques et essais cliniques',lesson:'bplbpc'},
-     {t:'L’intégrité des données',d:'Des données fiables : ALCOA+',lesson:'alcoa'}]}}];
+     {t:'L’intégrité des données',d:'Des données fiables : ALCOA+',lesson:'alcoa'}]}},
+ {id:'secu',t:'Santé et sécurité',ic:'helmet',c:'#2a8577',d:'Protéger les personnes au travail',levels:{
+  D:[{t:'Évaluer les risques professionnels',d:'Danger, risque, document unique',lesson:'duerp'},
+     {t:'Le risque chimique',d:'Pictogrammes, fiches de données de sécurité',lesson:'chimique'}],
+  A:[{t:'ISO 45001',d:'Le management de la santé et de la sécurité',lesson:'iso45001'}],
+  E:[]}}];
 
 /* Lexique des sigles (cliquables dans les leçons) */
 const SIGLES={
@@ -1141,6 +1151,139 @@ alcoa:{t:'L’intégrité des données',notion:'normes',lv:'E',sector:'pharma',m
   badge:['Gardien·ne','des données'],
   sources:['ANSM et EMA, intégrité des données dans les BPF','PIC/S PI 041 : bonnes pratiques de gestion et d’intégrité des données','Guide des Bonnes Pratiques de Fabrication, chapitre 4 et annexe 11 (systèmes informatisés)'],maj:'décembre 2026'},
 
+lean:{t:'L’amélioration continue',notion:'bases',lv:'A',sector:'labo',min:8,
+  anim:'story',
+  story:[['chart','#2f6fb3','Le Lean'],['blocks','#7b3fa0','Les 5S'],['users','#c25a8a','Le Kaizen'],['check','#3aa37b','Petit à petit']],
+  caps:['<b>1. Le Lean</b> cherche à supprimer les gaspillages : attentes, déplacements inutiles, stocks en trop, erreurs à corriger… pour faire mieux avec moins d’efforts.','<b>2. Les 5S</b> organisent un poste de travail : Trier, Ranger, Nettoyer, Standardiser, Suivre (faire durer).','<b>3. Le Kaizen</b>, « changement pour le mieux » en japonais : ce sont les équipes du terrain qui proposent de petites améliorations, régulièrement.','<b>4. Petit à petit :</b> de nombreuses petites améliorations valent souvent mieux qu’une grande révolution qui ne tient pas.'],
+  cards:[['t3','Le Lean','Une démarche née dans l’industrie automobile, qui vise à supprimer tout ce qui n’apporte pas de valeur au client.','Au labo : un technicien traverse le bâtiment dix fois par jour pour chercher des cônes de pipette. C’est un gaspillage de déplacement.'],
+   ['t2','Les 5S','Trier (garder l’utile), Ranger (une place pour chaque chose), Nettoyer, Standardiser (écrire et afficher la règle), Suivre (faire vivre dans le temps).','Une paillasse 5S : chaque outil a sa place marquée, et on voit tout de suite ce qui manque.'],
+   ['t1','Le Kaizen','De petites améliorations proposées par ceux qui font le travail, testées rapidement, puis généralisées si elles marchent.','Une technicienne propose de mettre les cônes au bout de chaque paillasse : 20 minutes gagnées par jour.'],
+   ['t3','Le lien avec le PDCA','L’amélioration continue tourne comme la roue : on planifie, on teste, on vérifie, et on généralise ce qui marche.','Le Kaizen, c’est souvent de petits tours de roue PDCA.']],
+  tip:'Améliorer, ce n’est pas forcément tout changer : c’est enlever un gaspillage à la fois.',
+  assoc:[['Lean','Supprimer ce qui n’apporte pas de valeur'],['5S','Trier, ranger, nettoyer, standardiser, suivre'],['Kaizen','De petites améliorations par les équipes'],['Gaspillage','Une attente, un déplacement ou un stock inutile']],
+  sit:{type:'order',text:'Tu es <b>technicien·ne qualité</b> dans un laboratoire. La paillasse de préparation des échantillons est encombrée : on y perd du temps et on y fait des erreurs. Tu lances un chantier 5S.',ask:'Remets les étapes des 5S dans l’ordre.',hint:'Indice : on ne range pas ce qu’on aurait dû jeter.',
+   items:[['Enlever tout ce qui ne sert pas : vieux tubes, réactifs périmés, outils en double','Trier'],['Donner une place à chaque objet et la marquer','Ranger'],['Nettoyer la paillasse et le matériel','Nettoyer'],['Écrire la règle et afficher une photo de la paillasse « idéale »','Standardiser'],['Vérifier chaque semaine que la règle est respectée','Suivre']],
+   end:'<b>Bravo !</b> Trier, ranger, nettoyer, standardiser, suivre : la paillasse reste rangée dans le temps, et les erreurs diminuent.'},
+  quiz:[
+   {q:'Quel est le but principal du Lean ?',ch:['Supprimer les gaspillages','Acheter plus de matériel','Travailler plus vite à tout prix'],a:0,e:'Le Lean supprime ce qui n’apporte pas de valeur : attentes, déplacements, stocks, erreurs.'},
+   {q:'Quelle est la première étape des 5S ?',ch:['Ranger','Trier','Nettoyer'],a:1,e:'On commence par trier : inutile de ranger ce qu’on devrait jeter.'},
+   {q:'Le Kaizen, c’est…',ch:['Une grande réorganisation décidée par la direction','De petites améliorations proposées par les équipes','Un logiciel japonais'],a:1,e:'Kaizen signifie « changement pour le mieux » : de petits pas, souvent proposés par le terrain.'},
+   {q:'Un technicien fait dix allers-retours par jour pour chercher du matériel. C’est…',ch:['Un gaspillage de déplacement','Une bonne habitude sportive','Obligatoire'],a:0,e:'Les déplacements inutiles sont l’un des gaspillages que le Lean cherche à supprimer.'},
+   {q:'Pourquoi le 5ᵉ S (Suivre) est-il important ?',ch:['Sans suivi, le désordre revient','Il ne sert à rien','Pour faire une photo'],a:0,e:'Sans suivi régulier, les bonnes habitudes se perdent en quelques semaines.'}],
+  retenir:['Le <b>Lean</b> supprime les gaspillages.','Les <b>5S</b> : trier, ranger, nettoyer, standardiser, suivre.','Le <b>Kaizen</b> : de petites améliorations régulières, proposées par les équipes.'],
+  badge:['Champion·ne','du 5S'],
+  sources:['AFNOR, l’amélioration continue et le Lean (afnor.org)','ISO 9001:2026, amélioration (iso.org)'],maj:'décembre 2026'},
+veille:{t:'La veille réglementaire',notion:'normes',lv:'A',sector:'cosmeto',min:8,
+  anim:'story',
+  story:[['search','#2f6fb3','Surveiller'],['doc','#7b3fa0','Identifier'],['target','#c25a8a','Évaluer l’impact'],['check','#3aa37b','Agir et tracer']],
+  caps:['<b>1. Surveiller :</b> les lois, les règlements et les normes changent. On suit régulièrement les sources officielles.','<b>2. Identifier</b> les textes qui concernent vraiment l’entreprise, parmi tout ce qui est publié.','<b>3. Évaluer l’impact :</b> qu’est-ce qui doit changer chez nous ? Pour quand ?','<b>4. Agir et tracer :</b> un plan d’actions, et un registre de veille qui prouve que l’entreprise suit ses obligations.'],
+  cards:[['t3','La veille réglementaire','Surveiller en continu les évolutions des textes (lois, règlements, normes) qui s’appliquent à l’entreprise.','Une nouvelle substance interdite dans les cosmétiques, une nouvelle version de norme, un nouveau guide des autorités…'],
+   ['t2','Les sources fiables','Les sites officiels : Légifrance, EUR-Lex (droit européen), ANSM, HAS, ISO et AFNOR, Journal officiel.','On évite de se fier à un simple article de blog : on remonte toujours au texte officiel.'],
+   ['t1','Le registre de veille','Un tableau qui liste les textes applicables, leur date, leur impact, les actions et leur état.','En audit ou en inspection, il prouve que l’entreprise connaît et respecte ses obligations.'],
+   ['t3','Anticiper','Les textes ont souvent une date d’application future : la veille permet de se préparer à temps.','Une interdiction publiée aujourd’hui peut s’appliquer dans 18 mois : c’est le temps de reformuler.']],
+  tip:'Une veille utile ne s’arrête pas à lire : elle se termine par une action et une trace.',
+  assoc:[['Veille réglementaire','Suivre l’évolution des textes applicables'],['EUR-Lex','Le site officiel du droit européen'],['Registre de veille','Le tableau des textes et des actions'],['Date d’application','Le jour où le texte devient obligatoire']],
+  sit:{type:'branch',start:'a',
+   end:'<b>Bien joué !</b> La veille a permis d’anticiper : le produit reste conforme, et l’entreprise peut le prouver.',
+   nodes:{
+    a:{text:'Tu es <b>chargé·e d’affaires réglementaires</b> dans une marque de cosmétiques. En faisant ta veille, tu lis qu’un nouveau règlement européen va <b>interdire un conservateur</b> présent dans votre crème la plus vendue, à partir d’une date dans 18 mois.',ask:'Que fais-tu ?',
+     opts:[['Rien pour l’instant : on a 18 mois.','b'],['Je vérifie le texte officiel sur EUR-Lex et je l’ajoute au registre de veille.','c']]},
+    b:{kind:'bad',retry:true,text:'Seize mois plus tard, quelqu’un s’en souvient… trop tard. Reformuler une crème, refaire les tests de stabilité et le dossier de sécurité prend plus d’un an. La crème doit être retirée des rayons à la date limite.'},
+    c:{kind:'mid',text:'Bon réflexe ! Le texte officiel confirme l’interdiction et précise la date d’application. Il faut maintenant décider de la suite.',ask:'Que proposes-tu ?',
+     opts:[['J’envoie un mail d’information à l’équipe, et c’est tout.','d'],['J’évalue l’impact avec la R&D et la qualité, et on fait un plan : nouvelle formule, tests, dossier, échéances.','e']]},
+    d:{kind:'bad',retry:true,text:'Tout le monde lit le mail… et chacun pense qu’un autre s’en occupe. Sans plan d’actions ni responsable, rien n’avance.'},
+    e:{kind:'good',final:true,text:'Exactement ! La nouvelle formule est prête six mois avant la date limite. Le registre de veille garde la trace de tout : texte, impact, actions, date de clôture.'}}},
+  quiz:[
+   {q:'La veille réglementaire, c’est…',ch:['Surveiller l’évolution des textes qui s’appliquent à l’entreprise','Surveiller les concurrents','Garder le bâtiment la nuit'],a:0,e:'Elle suit les lois, règlements et normes applicables.'},
+   {q:'Quelle source est la plus fiable pour un règlement européen ?',ch:['EUR-Lex','Un forum','Un réseau social'],a:0,e:'EUR-Lex publie les textes officiels de l’Union européenne.'},
+   {q:'À quoi sert le registre de veille ?',ch:['À lister les textes, leurs impacts et les actions','À noter les anniversaires','Rien de particulier'],a:0,e:'Il organise la veille et prouve, en audit, que l’entreprise suit ses obligations.'},
+   {q:'Un texte s’appliquera dans 18 mois. Que fait-on ?',ch:['On attend la dernière semaine','On évalue l’impact et on planifie les actions dès maintenant','On l’ignore'],a:1,e:'Anticiper laisse le temps de s’adapter sereinement.'},
+   {q:'La veille se termine par…',ch:['La lecture du texte','Une action et une trace dans le registre','Un mail sans suite'],a:1,e:'Lire ne suffit pas : il faut agir et garder la trace.'}],
+  retenir:['La <b>veille réglementaire</b> suit les textes applicables à l’entreprise, à partir de sources officielles.','On évalue l’<b>impact</b> de chaque nouveau texte et on planifie les actions.','Le <b>registre de veille</b> garde la trace et prouve la conformité.'],
+  badge:['Sentinelle','des textes'],
+  sources:['EUR-Lex, droit de l’Union européenne (eur-lex.europa.eu)','Légifrance (legifrance.gouv.fr)','ISO 9001:2026 et ISO 14001, obligations de conformité'],maj:'décembre 2026'},
+duerp:{t:'Évaluer les risques professionnels',notion:'secu',lv:'D',sector:'labo',min:8,
+  anim:'story',
+  story:[['shield','#c25a8a','Danger ou risque ?'],['doc','#7b3fa0','Le document unique'],['blocks','#2f6fb3','Collectif d’abord'],['helmet','#2a8577','Puis individuel']],
+  caps:['<b>1. Danger ou risque ?</b> Le danger, c’est ce qui peut faire mal (un produit corrosif). Le risque, c’est la possibilité d’être blessé quand on y est exposé (s’éclabousser en le versant).','<b>2. Le document unique</b> (DUERP) : l’employeur doit évaluer les risques de chaque poste et les écrire dans ce document.','<b>3. Protéger d’abord tout le monde :</b> supprimer le danger si possible, sinon le remplacer, puis mettre des protections collectives (hotte, ventilation).','<b>4. Puis chacun :</b> les équipements de protection individuelle (gants, lunettes, blouse) viennent en complément, pas à la place.'],
+  cards:[['t3','Danger et risque','Danger : ce qui peut causer un dommage. Risque : la combinaison de l’exposition à ce danger et de la gravité possible.','Un flacon d’acide fermé dans une armoire : danger présent, risque faible. Le même flacon ouvert sans gants : risque élevé.'],
+   ['t2','Le document unique (DUERP)','Obligatoire pour tout employeur dès le premier salarié. Il recense les risques de chaque unité de travail et les actions de prévention.','Il est mis à jour régulièrement, et à chaque changement important (nouvelle machine, nouveau produit).'],
+   ['t1','L’ordre de la prévention','Supprimer le danger, le remplacer par moins dangereux, protéger collectivement, puis protéger individuellement, et former.','Remplacer un solvant toxique par un moins dangereux vaut mieux que distribuer des masques.'],
+   ['t3','Les EPI','Les équipements de protection individuelle : gants, lunettes, blouse, masque, chaussures de sécurité. Ils protègent celui qui les porte, s’ils sont adaptés et bien portés.','Des gants en latex ne protègent pas de tous les solvants : il faut choisir le bon matériau.']],
+  tip:'Protection collective d’abord, protection individuelle ensuite : la hotte protège tout le monde, les gants seulement celui qui les porte.',
+  assoc:[['Danger','Ce qui peut causer un dommage'],['Risque','La possibilité d’être blessé par ce danger'],['DUERP','Le document unique d’évaluation des risques'],['EPI','Gants, lunettes, blouse…']],
+  sit:{type:'sort',text:'Tu es <b>technicien·ne HSE</b> dans un laboratoire. Tu mets à jour le document unique du poste de préparation des échantillons, et tu classes les mesures de protection.',ask:'Protection collective ou individuelle ?',cats:['Collective','Individuelle'],
+   items:[['Une hotte aspirante pour manipuler les solvants','Collective','Elle protège toutes les personnes de la pièce : collective.'],['Des gants adaptés aux produits chimiques','Individuelle','Ils protègent celui qui les porte : EPI.'],['Des lunettes de protection','Individuelle','Elles protègent celui qui les porte : EPI.'],['Un poste de sécurité microbiologique','Collective','Il protège le manipulateur, l’environnement et l’échantillon : collective.'],['La ventilation de la salle','Collective','Elle protège tout le monde : collective.'],['La blouse','Individuelle','Elle protège celui qui la porte : EPI.']],
+   end:'<b>Bravo !</b> On met d’abord en place les protections collectives, et les EPI viennent en complément.'},
+  quiz:[
+   {q:'Quelle est la différence entre danger et risque ?',ch:['Aucune','Le danger peut causer un dommage ; le risque, c’est la possibilité d’être blessé quand on y est exposé','Le risque est toujours plus grave'],a:1,e:'Sans exposition au danger, le risque est faible.'},
+   {q:'Le document unique (DUERP) est obligatoire…',ch:['Seulement dans les grandes entreprises','Pour tout employeur dès le premier salarié','Jamais'],a:1,e:'Tout employeur doit évaluer les risques et les écrire dans le document unique.'},
+   {q:'Quelle mesure passe en premier ?',ch:['Distribuer des gants','Supprimer ou remplacer le danger','Afficher une affiche'],a:1,e:'On cherche d’abord à supprimer ou remplacer le danger, puis à protéger collectivement.'},
+   {q:'Une hotte aspirante est une protection…',ch:['Collective','Individuelle'],a:0,e:'Elle protège toutes les personnes présentes.'},
+   {q:'Quand met-on à jour le document unique ?',ch:['Jamais','Régulièrement, et à chaque changement important','Uniquement en cas d’accident'],a:1,e:'Nouveau produit, nouvelle machine, nouvelle organisation : les risques changent.'}],
+  retenir:['Le <b>danger</b> peut causer un dommage ; le <b>risque</b> dépend de l’exposition.','Le <b>document unique (DUERP)</b> recense les risques de chaque poste : il est obligatoire.','On supprime ou remplace le danger, puis on protège <b>collectivement</b>, et enfin <b>individuellement</b> (EPI).'],
+  badge:['Gardien·ne de','la sécurité'],
+  sources:['INRS, évaluation des risques professionnels (inrs.fr)','Code du travail, document unique d’évaluation des risques (legifrance.gouv.fr)'],maj:'décembre 2026'},
+chimique:{t:'Le risque chimique',notion:'secu',lv:'D',sector:'labo',min:8,
+  anim:'story',
+  story:[['shield','#c25a8a','Les pictogrammes'],['doc','#7b3fa0','La fiche de données de sécurité'],['blocks','#2f6fb3','Bien stocker'],['helmet','#2a8577','Bien se protéger']],
+  caps:['<b>1. Les pictogrammes</b> en losange rouge sur l’étiquette disent le type de danger : inflammable, corrosif, toxique, dangereux pour l’environnement…','<b>2. La fiche de données de sécurité</b> (FDS) détaille tout en 16 rubriques : dangers, premiers secours, stockage, protections à porter.','<b>3. Bien stocker :</b> on sépare les produits incompatibles (par exemple les acides et les bases) et on les range dans des armoires adaptées.','<b>4. Bien se protéger :</b> on manipule sous hotte si besoin, avec les EPI indiqués dans la fiche.'],
+  cards:[['t3','Les pictogrammes','Le règlement européen CLP fixe 9 pictogrammes de danger : flamme, flamme sur un cercle, bombe qui explose, bouteille de gaz, corrosion, tête de mort, point d’exclamation, silhouette « danger pour la santé », environnement.','La silhouette avec une étoile sur la poitrine signale par exemple un produit cancérogène ou toxique pour la reproduction.'],
+   ['t2','La FDS','La fiche de données de sécurité, fournie par le fabricant, contient 16 rubriques. On la lit avant d’utiliser un produit qu’on ne connaît pas.','Rubrique 8 : les protections à porter. Rubrique 4 : les premiers secours.'],
+   ['t1','Un flacon sans étiquette','Un produit non identifié est un danger : on ne l’utilise pas, on ne le sent pas, on le signale.','Toujours étiqueter un produit transvasé dans un autre récipient.'],
+   ['t3','Les produits CMR','Cancérogènes, mutagènes, toxiques pour la reproduction : ils demandent des précautions renforcées, et on cherche à les remplacer.','Certains solvants peuvent souvent être remplacés par des produits moins dangereux.']],
+  tip:'Un produit inconnu ? On lit l’étiquette et la FDS avant de l’ouvrir, jamais après.',
+  assoc:[['Pictogramme','Le losange rouge qui indique le danger'],['FDS','La fiche de données de sécurité, en 16 rubriques'],['CLP','Le règlement européen sur l’étiquetage des produits'],['CMR','Cancérogène, mutagène, toxique pour la reproduction']],
+  sit:{type:'branch',start:'a',
+   end:'<b>Bien joué !</b> Un produit non identifié ne s’utilise jamais. L’étiquetage et les fiches de données de sécurité sont la première protection.',
+   nodes:{
+    a:{text:'Tu es <b>technicien·ne HSE</b> dans un laboratoire. En faisant le tour des paillasses, tu trouves un flacon de liquide transparent <b>sans étiquette</b>. Un collègue te dit : « C’est sûrement de l’éthanol, tu peux le jeter dans l’évier. »',ask:'Que fais-tu ?',
+     opts:[['Je le sens pour vérifier que c’est bien de l’éthanol.','b'],['Je le vide dans l’évier, comme il dit.','c'],['Je l’isole sous la hotte, je ne l’utilise pas et je cherche qui l’a préparé.','d']]},
+    b:{kind:'bad',retry:true,text:'Certains produits sont toxiques ou corrosifs par inhalation, même en petite quantité. On ne sent jamais un produit pour l’identifier : c’est l’étiquette et la FDS qui le disent.'},
+    c:{kind:'bad',retry:true,text:'Si ce n’est pas de l’éthanol mais un solvant toxique ou un produit dangereux pour l’environnement, il part dans les canalisations. Les déchets chimiques doivent être collectés et éliminés par une filière adaptée.'},
+    d:{kind:'mid',text:'Bon réflexe ! Tu retrouves la personne : c’est un mélange qu’elle a transvasé hier pour « gagner du temps ». Tu étiquettes le flacon d’après la FDS du produit d’origine.',ask:'Comment éviter que ça recommence ?',
+     opts:[['Rien de plus, c’était un cas isolé.','e'],['Mettre des étiquettes vierges à chaque poste, rappeler la règle en réunion et l’ajouter à la procédure.','f']]},
+    e:{kind:'bad',retry:true,text:'Le mois suivant, deux autres flacons sans étiquette apparaissent. Quand les étiquettes sont loin et que la règle n’est pas rappelée, l’habitude ne prend pas.'},
+    f:{kind:'good',final:true,text:'Exactement ! Avec des étiquettes à portée de main et une règle connue de tous, plus aucun flacon anonyme ne traîne sur les paillasses.'}}},
+  quiz:[
+   {q:'Où trouve-t-on les protections à porter pour un produit chimique ?',ch:['Dans sa fiche de données de sécurité (FDS)','Sur l’emballage du colis','Nulle part'],a:0,e:'La FDS détaille dangers, protections, stockage et premiers secours.'},
+   {q:'Combien de rubriques compte une FDS ?',ch:['3','16','100'],a:1,e:'La fiche de données de sécurité comporte 16 rubriques.'},
+   {q:'Un flacon n’a pas d’étiquette. Tu…',ch:['Le sens pour l’identifier','Ne l’utilises pas, l’isoles et le signales','Le vides dans l’évier'],a:1,e:'Un produit non identifié ne s’utilise jamais, et ne se sent jamais.'},
+   {q:'Que signifie CMR ?',ch:['Cancérogène, mutagène, toxique pour la reproduction','Contrôle de la matière reçue','Chimie, médecine, recherche'],a:0,e:'Ces produits demandent des précautions renforcées.'},
+   {q:'Pourquoi séparer les acides et les bases dans le stockage ?',ch:['Pour faire joli','Parce qu’ils peuvent réagir dangereusement ensemble','Ce n’est pas utile'],a:1,e:'Des produits incompatibles peuvent réagir violemment en cas de fuite.'}],
+  retenir:['Les <b>pictogrammes</b> du règlement CLP indiquent le type de danger.','La <b>FDS</b> (16 rubriques) dit comment stocker, se protéger et réagir en cas d’accident.','Un produit sans étiquette ne s’utilise jamais ; on étiquette toujours ce qu’on transvase.'],
+  badge:['Expert·e','des pictos'],
+  sources:['INRS, risque chimique et fiches de données de sécurité (inrs.fr)','Règlement (CE) n° 1272/2008 (CLP), classification et étiquetage'],maj:'décembre 2026'},
+iso45001:{t:'ISO 45001',notion:'secu',lv:'A',sector:'agro',min:8,
+  anim:'story',
+  story:[['helmet','#2a8577','Santé et sécurité'],['users','#7b3fa0','Les travailleurs impliqués'],['shield','#c25a8a','Les presque-accidents'],['chart','#2f6fb3','S’améliorer']],
+  caps:['<b>1. L’ISO 45001</b> donne les exigences d’un système de management de la santé et de la sécurité au travail, avec la même structure que l’ISO 9001 et l’ISO 14001.','<b>2. Les travailleurs sont impliqués :</b> ils sont consultés et participent, car ce sont eux qui connaissent les risques du terrain.','<b>3. Les presque-accidents</b> (quand rien ne s’est passé, mais de peu) se déclarent aussi : ils annoncent les accidents de demain.','<b>4. On s’améliore</b> avec la roue PDCA : objectifs, actions, indicateurs (accidents, presque-accidents), audits.'],
+  cards:[['t3','L’ISO 45001','La norme volontaire et certifiable du management de la santé et de la sécurité au travail. Avec l’ISO 9001 et l’ISO 14001, elle forme le trio du QHSE.','Une usine certifiée sur les trois normes a un système de management intégré QHSE.'],
+   ['t2','La participation','La norme insiste sur la consultation et la participation des travailleurs à l’identification des dangers et aux solutions.','Les opérateurs participent à l’analyse d’un accident et proposent des solutions.'],
+   ['t1','Les presque-accidents','Un événement qui aurait pu blesser quelqu’un. Les déclarer permet d’agir avant le vrai accident.','Un carton tombe d’une étagère à côté d’un opérateur : personne n’est blessé, mais on déclare et on analyse.'],
+   ['t3','Les indicateurs','Nombre d’accidents, taux de fréquence, presque-accidents déclarés, actions réalisées…','Beaucoup de presque-accidents déclarés, c’est souvent le signe d’une bonne culture sécurité.']],
+  tip:'Un presque-accident, c’est un accident qui t’a prévenu : il faut l’écouter.',
+  assoc:[['ISO 45001','Le management de la santé et de la sécurité au travail'],['Presque-accident','Un événement qui aurait pu blesser'],['Participation','Les travailleurs impliqués dans la prévention'],['QHSE','Qualité, hygiène, sécurité, environnement']],
+  sit:{type:'branch',start:'a',
+   end:'<b>Bravo !</b> Déclarer et traiter les presque-accidents, c’est prévenir les accidents. C’est le cœur d’une bonne culture sécurité.',
+   nodes:{
+    a:{text:'Tu es <b>animateur·rice QHSE</b> dans une usine agroalimentaire certifiée ISO 45001. Un opérateur te raconte qu’il a <b>glissé</b> près de la ligne de lavage ce matin : il s’est rattrapé de justesse, sans se blesser.',ask:'Que fais-tu ?',
+     opts:[['Rien : il n’y a pas eu de blessure.','b'],['Je lui demande de déclarer ce presque-accident, et j’analyse la cause avec l’équipe.','c']]},
+    b:{kind:'bad',retry:true,text:'Trois semaines plus tard, une autre opératrice glisse au même endroit et se fracture le poignet. Le presque-accident était un avertissement, et personne ne l’a écouté.'},
+    c:{kind:'mid',text:'Bon réflexe ! L’analyse montre une petite fuite d’eau permanente sous la ligne de lavage, et un sol devenu lisse avec le temps.',ask:'Quelle action choisis-tu ?',
+     opts:[['Poser un panneau « Attention, sol glissant ».','d'],['Réparer la fuite, poser un revêtement antidérapant, et suivre les déclarations dans cette zone.','e']]},
+    d:{kind:'bad',retry:true,text:'Le panneau devient vite invisible pour ceux qui passent tous les jours. La fuite et le sol lisse sont toujours là : le danger n’a pas été supprimé.'},
+    e:{kind:'good',final:true,text:'Exactement ! On agit sur la cause et on protège collectivement. Tu remercies l’opérateur pour sa déclaration : c’est grâce à lui qu’un accident a été évité.'}}},
+  quiz:[
+   {q:'L’ISO 45001 concerne…',ch:['La santé et la sécurité au travail','Les cosmétiques','L’étalonnage'],a:0,e:'C’est la norme de management de la santé et de la sécurité au travail.'},
+   {q:'Un presque-accident, c’est…',ch:['Un accident grave','Un événement qui aurait pu blesser, sans blessure','Un accident hors du travail'],a:1,e:'Rien ne s’est passé, mais de peu : il faut le déclarer et l’analyser.'},
+   {q:'Pourquoi déclarer les presque-accidents ?',ch:['Pour punir les gens','Pour agir avant qu’un vrai accident arrive','Ce n’est pas utile'],a:1,e:'Ils révèlent les dangers avant qu’ils ne blessent quelqu’un.'},
+   {q:'Avec quelles normes l’ISO 45001 forme-t-elle le trio QHSE ?',ch:['ISO 9001 et ISO 14001','ISO 15189 et ISO 17025','ISO 22716 et ISO 22000'],a:0,e:'Qualité (9001), environnement (14001), santé-sécurité (45001).'},
+   {q:'Quel est le rôle des travailleurs dans l’ISO 45001 ?',ch:['Aucun','Ils sont consultés et participent à la prévention','Ils signent seulement les documents'],a:1,e:'La norme insiste sur leur consultation et leur participation.'}],
+  retenir:['L’<b>ISO 45001</b> est la norme volontaire du management de la santé et de la sécurité au travail.','Les <b>travailleurs</b> sont consultés et participent à la prévention.','Les <b>presque-accidents</b> se déclarent et s’analysent : ils préviennent les accidents.'],
+  badge:['As de la','prévention'],
+  sources:['ISO 45001 : systèmes de management de la santé et de la sécurité au travail (iso.org)','INRS, démarche de prévention (inrs.fr)'],maj:'décembre 2026'},
+
 pdca:{t:'La roue PDCA',notion:'bases',lv:'D',sector:'agro',min:8,
   anim:'pdca',
   cards:[['t3','Plan : planifier','On analyse la situation, on fixe un objectif mesurable et on décide des actions.','Analyser les réclamations et viser moins de 1 % de produits non conformes.'],
@@ -1399,7 +1542,9 @@ function ring(sz){const tot=Object.keys(LESSONS).length,p=tot?doneCount()/tot:0,
 const TABS=[['home','home','Accueil'],['notions','book','Notions'],['secteurs','factory','Secteurs'],['jobs','compass','Métiers'],['me','user','Profil']];
 const navHtml=(cur,side)=>(side?TABS.concat([['lex','doc','Lexique']]):TABS).map(t=>`<button class="nb ${t[0]===cur?'on':''}" data-tab="${t[0]}">${I(t[1])}${t[2]}</button>`).join('');
 let timer=null;
-function go(tab,arg){clearInterval(timer);const nt=tab==='carnet'?'me':tab;document.getElementById('sidenav').innerHTML=navHtml(nt,true);document.getElementById('tabs').innerHTML=navHtml(nt,false);(R[tab]||home)(arg);window.scrollTo(0,0)}
+let NAVLOCK=false;
+function push(st){if(NAVLOCK)return;try{const cur=history.state;if(cur&&cur.v===st.v&&cur.a===st.a)return;history.pushState(st,'','#'+st.v+(st.a?'/'+st.a:''))}catch(e){}}
+function go(tab,arg){clearInterval(timer);document.body.classList.remove('focus');push({v:tab});const nt=tab==='carnet'?'me':tab;document.getElementById('sidenav').innerHTML=navHtml(nt,true);document.getElementById('tabs').innerHTML=navHtml(nt,false);(R[tab]||home)(arg);window.scrollTo(0,0)}
 
 /* --- Sigles cliquables --- */
 const SIG_RE=new RegExp('\\b('+Object.keys(SIGLES).sort((a,b)=>b.length-a.length).join('|')+')\\b','g');
@@ -1464,7 +1609,7 @@ function home(){
  <div>${I('compass')}<b>Des métiers à découvrir</b><span class="meta">Pour savoir où la qualité peut te mener</span></div></div></section>
  <h2 class="sec-h">Par où commencer ?</h2>
  <div class="grid">
-  <button class="tile" style="--c:#7b3fa0" data-tab="notions"><span class="badge-ic">${I('book')}</span><h3>Par notion</h3><span class="meta">4 thèmes, 3 niveaux, 32 notions</span></button>
+  <button class="tile" style="--c:#7b3fa0" data-tab="notions"><span class="badge-ic">${I('book')}</span><h3>Par notion</h3><span class="meta">${NOTIONS.length} thèmes, 3 niveaux, ${Object.keys(LESSONS).length} leçons</span></button>
   <button class="tile" style="--c:#2f6fb3" data-tab="secteurs"><span class="badge-ic">${I('factory')}</span><h3>Par secteur</h3><span class="meta">Labo, pharma, agroalimentaire, cosmétique, hôpital…</span></button>
   <button class="tile" style="--c:#c25a8a" data-tab="jobs"><span class="badge-ic">${I('compass')}</span><h3>Les métiers</h3><span class="meta">Les grandes familles de la qualité</span></button>
   <button class="tile" style="--c:#123a5e" data-tab="lex"><span class="badge-ic">${I('doc')}</span><h3>Le lexique</h3><span class="meta">Tous les sigles expliqués simplement</span></button>
@@ -1474,7 +1619,7 @@ function home(){
 
 /* --- Test d'entrée --- */
 function placement(){
- V.innerHTML=`<div class="narrow"><div class="talk hello"><div class="talk-e">${ERLEN}</div><p class="bubble"><b class="who">Erlie</b>Bonjour, moi c’est Erlie ! Ici, tu vas découvrir la qualité dans la santé, pas à pas : des leçons courtes, des quiz et des mises en situation. Je t’accompagne !</p></div>
+ V.innerHTML=`<div class="narrow"><div class="talk hello"><div class="talk-e">${ERLEN}</div><p class="bubble"><b class="who">Erlie</b>Bonjour, moi c’est Erlie ! Ici, tu vas découvrir la qualité, partout où la santé compte : des leçons courtes, des quiz et des mises en situation. On avance pas à pas, je t’accompagne !</p></div>
  <div class="card" style="margin-top:18px;text-align:center"><h1 style="margin:0 0 8px">Bienvenue sur Qualis</h1><p style="margin:0">Tu découvres la qualité, ou tu as déjà quelques bases ? Réponds à 9 petites questions : je te conseillerai un niveau de départ.</p></div>
  <button class="btn" id="tgo">Faire le test (3 minutes)</button><button class="btn ghost" id="tskip">Je débute, je commence au début</button></div>`;
  document.getElementById('tgo').onclick=()=>testQ(0);
@@ -1501,23 +1646,23 @@ function testEnd(sc){
 
 const playable=n=>['D','A','E'].reduce((a,l)=>a+lvIds(n,l).length,0);
 function notions(){
- V.innerHTML=`<h1>Les notions</h1><p class="meta">4 thèmes, 3 niveaux. Dans chaque thème : la Découverte dans l’ordre, puis l’Approfondi s’ouvre, puis l’Expert.</p><div class="grid" style="margin-top:18px">`+
+ V.innerHTML=`<h1>Les notions</h1><p class="meta">${NOTIONS.length} thèmes, 3 niveaux. Dans chaque thème : la Découverte dans l’ordre, puis l’Approfondi s’ouvre, puis l’Expert.</p><div class="grid" style="margin-top:18px">`+
  NOTIONS.map(n=>{const k=playable(n);return `<button class="tile" style="--c:${n.c}" data-notion="${n.id}"><span class="badge-ic">${I(n.ic)}</span><h3>${n.t}</h3><span class="meta">${n.d}</span><span><span class="chip">${k?k+' leçon'+(k>1?'s':''):'En préparation'}</span></span></button>`}).join('')+
  `</div><button class="tile" style="--c:#123a5e;margin-top:14px;width:100%" data-tab="lex"><h3 style="display:flex;gap:10px;align-items:center">${I('doc')} Le lexique des sigles</h3><span class="meta">AQ, CQ, BPF, HACCP, CAPA, COFRAC… tout expliqué simplement</span></button>`;
 }
-function notion(id){
+function notion(id){push({v:'notion',a:id});
  const n=NOTIONS.find(x=>x.id===id);
 
  V.innerHTML=`<div class="narrow"><button class="back" data-tab="notions">${I('back')} Toutes les notions</button>
  <div class="page-h" style="--c:${n.c}"><span class="badge-ic">${I(n.ic)}</span><div><h1>${n.t}</h1><p class="meta" style="margin:4px 0 0">${n.d}</p></div></div>`+
  (playable(n)?'':`<div class="card" style="background:var(--tint)"><h3>Ce thème est en préparation</h3><p style="margin:6px 0 0">Voici son programme : les leçons arrivent bientôt. En attendant, commence par <button class="sig" data-notion="bases">Les bases</button>.</p></div>`)+
- ['D','A','E'].map(lv=>`<h2 class="lvl"><span class="lvl-dot lv-${lv}"></span>${LV[lv]}${S.level===lv?' <span class="chip">ton niveau</span>':''}${levelOpen(n,lv)?'':` <span class="lvl-lock">${I('lock')}</span>`}</h2>`+n.levels[lv].map(x=>lessonRow(Object.assign({notion:n,lv},x))).join('')).join('')+`</div>`;
+ ['D','A','E'].filter(lv=>n.levels[lv].length).map(lv=>`<h2 class="lvl"><span class="lvl-dot lv-${lv}"></span>${LV[lv]}${S.level===lv?' <span class="chip">ton niveau</span>':''}${levelOpen(n,lv)?'':` <span class="lvl-lock">${I('lock')}</span>`}</h2>`+n.levels[lv].map(x=>lessonRow(Object.assign({notion:n,lv},x))).join('')).join('')+`</div>`;
 }
 function secteurs(){
  V.innerHTML=`<h1>Les secteurs</h1><p class="meta">La qualité ne s’arrête pas au labo. Choisis un secteur pour le découvrir.</p><div class="grid" style="margin-top:18px">`+
  SECTEURS.map(s=>{const k=Object.values(LESSONS).filter(l=>l.sector===s.id).length;return `<button class="tile" style="--c:${s.c}" data-sect="${s.id}"><span class="badge-ic">${I(s.ic)}</span><h3>${s.t}</h3><span class="meta">${s.d}</span><span>${k?`<span class="chip">${k} leçon${k>1?'s':''}</span>`:''}${(n=>n?`<span class="chip">${n} mise${n>1?'s':''} en situation</span>`:'')(Object.values(CASES).filter(c=>c.sect.includes(s.id)).length)}</span></button>`}).join('')+`</div>`;
 }
-function secteur(id){
+function secteur(id){push({v:'secteur',a:id});
  const s=SECTEURS.find(x=>x.id===id),ls=Object.entries(LESSONS).filter(([k,l])=>l.sector===id);
  V.innerHTML=`<div class="narrow"><button class="back" data-tab="secteurs">${I('back')} Tous les secteurs</button>
  <div class="page-h" style="--c:${s.c}"><span class="badge-ic">${I(s.ic)}</span><div><h1>${s.t}</h1><p class="meta" style="margin:4px 0 0">${s.d}</p></div></div>
@@ -1534,7 +1679,7 @@ function secteur(id){
 
 /* ===== MOTEUR DES LEÇONS ===== */
 let CUR=null,step=0;const STEPS=6;
-const shell=(inner,canBack=true)=>{V.innerHTML=`<div class="narrow">${canBack?`<button class="back" data-tab="home">${I('back')} Quitter la leçon</button>`:''}<div class="steps">${Array.from({length:STEPS},(_,i)=>`<span class="${i<=step?'done':''}"></span>`).join('')}</div>${inner}</div>`};
+const shell=(inner,canBack=true)=>{document.body.classList.add('focus');V.innerHTML=`<div class="narrow">${canBack?`<button class="back" data-tab="home">${I('back')} Quitter la leçon</button>`:''}<div class="steps">${Array.from({length:STEPS},(_,i)=>`<span class="${i<=step?'done':''}"></span>`).join('')}</div>${inner}</div>`};
 const ANIMS={
  pipe:{caps:['<b>1. Le frigo d’échantillons du labo.</b> Il doit rester à 4 °C. Tout va bien.','<b>2. Le problème :</b> le thermomètre affiche 9 °C ! Les échantillons risquent de s’abîmer.','<b>3. Palliatif :</b> on déplace les échantillons dans un autre frigo. Ils sont protégés… mais le premier frigo est toujours en panne.','<b>4. Correctif :</b> le technicien répare le thermostat. Le frigo revient à 4 °C : la cause est supprimée.','<b>5. Préventif :</b> on ajoute une alarme de température et un relevé chaque jour, pour réagir avant le prochain problème.'],
   draw:ph=>{
@@ -1585,13 +1730,13 @@ function storyAnim(L){return {caps:L.caps,draw:ph=>{const st=L.story[ph];
  <div class="story-big" style="--c:${st[1]}">${I(st[0])}</div><div class="story-lab" style="color:${st[1]}">${st[2]}</div></div>`}}}
 function caseTile(k,from){const c=CASES[k],col=(SECTEURS.find(x=>x.id===c.sect[0])||{}).c||'#7b3fa0';
  return `<button class="tile case-tile" style="--c:${col}" data-case="${k}" data-from="${from}"><span class="case-ill sm" style="--c:${col}"><span>${I(c.ill[0])}</span><span>${I(c.ill[1])}</span></span><span><span class="chip">${c.fam}</span><h3>${c.t}</h3><span class="meta">À toi de jouer : chaque choix a ses conséquences.</span></span></button>`}
-function playCase(id,from){const st=CASES[id];from=from||('sect:'+st.sect[0]);
+function playCase(id,from){push({v:'case',a:id,f:from});const st=CASES[id];from=from||('sect:'+st.sect[0]);
  const sid=from.startsWith('sect:')?from.slice(5):null,sc=sid?SECTEURS.find(x=>x.id===sid):null;
  const col=(SECTEURS.find(x=>x.id===st.sect[0])||{}).c||'#7b3fa0';
  const backAttr=sc?`data-sect="${sid}"`:`data-tab="jobs"`,backTxt=sc?sc.t:'Les métiers';
- const sh=inner=>{V.innerHTML=`<div class="narrow"><button class="back" ${backAttr}>${I('back')} ${backTxt}</button><p class="meta" style="margin:0 0 4px">${st.t} · ${st.fam}</p>${inner}</div>`};
+ const sh=inner=>{document.body.classList.add('focus');V.innerHTML=`<div class="narrow"><button class="back" ${backAttr}>${I('back')} ${backTxt}</button><p class="meta" style="margin:0 0 4px">${st.t} · ${st.fam}</p>${inner}</div>`};
  branch(st,sh,{ill:st.ill,col,ret:`<button class="btn" ${backAttr}>${sc?'Retour au secteur':'Retour aux métiers'}</button>`});window.scrollTo(0,0)}
-function startLesson(id){CUR=LESSONS[id];CUR.id=id;s0()}
+function startLesson(id){push({v:'lesson',a:id});CUR=LESSONS[id];CUR.id=id;s0()}
 function s0(){
  step=0;let ph=0;clearInterval(timer);const A=CUR.anim==='story'?storyAnim(CUR):ANIMS[CUR.anim],N=A.caps.length;
  shell(`<p class="meta" style="margin:0 0 4px">${CUR.t}</p><div class="scene" id="sc">${A.draw(0)}</div>
@@ -1798,7 +1943,16 @@ document.addEventListener('click',e=>{
  else if(t.dataset.lesson){clearInterval(timer);startLesson(t.dataset.lesson);window.scrollTo(0,0)}
  else if(t.dataset.step){clearInterval(timer);STEPF[t.dataset.step]();window.scrollTo(0,0)}
 });
-save();go('home');
+window.addEventListener('popstate',e=>{const st=e.state||{v:'home'};NAVLOCK=true;
+ try{document.querySelectorAll('.award').forEach(x=>x.remove());
+  if(st.v==='notion'){go('notions');notion(st.a)}
+  else if(st.v==='secteur'){go('secteurs');secteur(st.a)}
+  else if(st.v==='case'){go(st.f==='jobs'?'jobs':'secteurs');playCase(st.a,st.f)}
+  else if(st.v==='lesson'){go('home');startLesson(st.a)}
+  else go(R[st.v]?st.v:'home');
+  window.scrollTo(0,0)}finally{NAVLOCK=false}});
+try{history.replaceState({v:'home'},'','#home')}catch(e){}
+save();NAVLOCK=true;go('home');NAVLOCK=false;
 
 }
 </script>
